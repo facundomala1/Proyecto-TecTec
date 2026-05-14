@@ -1,0 +1,42 @@
+{
+  "agencia": "TecTec",
+  "descripcion": "Soluciones de software avanzadas y plataforma de servicios digitales orientadas a resultados de alto impacto.",
+  "servicios": [
+    {
+      "id": 1,
+      "titulo": "Desarrollo Web Full-Stack",
+      "estado": "Activo",
+      "tecnologias": ["React", "Node.js", "TypeScript"]
+    },
+    {
+      "id": 2,
+      "titulo": "Aplicaciones Móviles",
+      "estado": "Activo",
+      "tecnologias": ["Flutter", "React Native"]
+    },
+    {
+      "id": 3,
+      "titulo": "Consultoría Cloud",
+      "estado": "En progreso",
+      "tecnologias": ["AWS", "Docker", "Kubernetes"]
+    },
+    {
+      "id": 4,
+      "titulo": "Inteligencia Artificial",
+      "estado": "Activo",
+      "tecnologias": ["Python", "TensorFlow", "OpenAI"]
+    },
+    {
+      "id": 5,
+      "titulo": "Diseño UI/UX Premium",
+      "estado": "Activo",
+      "tecnologias": ["Figma", "TailwindCSS"]
+    },
+    {
+      "id": 6,
+      "titulo": "Ciberseguridad",
+      "estado": "Mantenimiento",
+      "tecnologias": ["Auditoría", "Pentesting"]
+    }
+  ]
+}
